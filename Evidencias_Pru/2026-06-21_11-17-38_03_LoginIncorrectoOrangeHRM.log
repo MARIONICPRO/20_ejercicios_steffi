@@ -1,0 +1,14 @@
+[11:17:38] INICIO DE PRUEBA: 03_LoginIncorrectoOrangeHRM
+[11:17:38] Fecha: 2026-06-21 11:17:38
+[11:17:41] Pagina de login de OrangeHRM cargada
+[11:17:41] Captura guardada: 2026-06-21_11-17-41_01_PantallaLogin.png
+[11:17:43] Captura guardada: 2026-06-21_11-17-42_02_CampoUsuario.png
+[11:17:43] Usuario Admin ingresado
+[11:17:44] Captura guardada: 2026-06-21_11-17-44_03_CampoPassword.png
+[11:17:44] Contraseña incorrecta ingresada
+[11:17:45] Captura guardada: 2026-06-21_11-17-45_04_BotonLogin.png
+[11:17:45] Clic en boton de Login ejecutado
+[11:17:46] Mensaje de error mostrado: Invalid credentials
+[11:17:47] Captura guardada: 2026-06-21_11-17-47_05_MensajeError.png
+[11:17:47] Captura guardada: 2026-06-21_11-17-47_06_FormularioConError.png
+[11:17:47] PRUEBA FINALIZADA

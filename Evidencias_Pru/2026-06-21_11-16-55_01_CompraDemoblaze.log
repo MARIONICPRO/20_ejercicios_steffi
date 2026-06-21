@@ -1,0 +1,20 @@
+[11:16:55] INICIO DE PRUEBA: 01_CompraDemoblaze
+[11:16:55] Fecha: 2026-06-21 11:16:55
+[11:16:57] Pagina inicial de Demoblaze cargada
+[11:16:57] Captura guardada: 2026-06-21_11-16-57_01_PaginaInicial.png
+[11:16:58] Tarjeta de producto identificada: Samsung galaxy s6
+[11:16:59] Captura guardada: 2026-06-21_11-16-58_02_TarjetaProducto.png
+[11:17:00] Detalle del producto cargado - Nombre: Samsung galaxy s6
+[11:17:00] Captura guardada: 2026-06-21_11-17-00_03_DetalleProducto.png
+[11:17:00] Boton Add to cart localizado
+[11:17:01] Captura guardada: 2026-06-21_11-17-01_04_BotonAddToCart.png
+[11:17:01] Alerta detectada con texto: Product added
+[11:17:01] Alerta aceptada
+[11:17:03] Carrito cargado con el producto agregado
+[11:17:03] Captura guardada: 2026-06-21_11-17-03_05_Carrito.png
+[11:17:03] Formulario de compra abierto
+[11:17:04] Captura guardada: 2026-06-21_11-17-03_06_FormularioCompra.png
+[11:17:04] Captura guardada: 2026-06-21_11-17-04_07_FormularioLleno.png
+[11:17:07] Compra confirmada exitosamente
+[11:17:07] Captura guardada: 2026-06-21_11-17-07_08_ConfirmacionCompra.png
+[11:17:07] PRUEBA FINALIZADA

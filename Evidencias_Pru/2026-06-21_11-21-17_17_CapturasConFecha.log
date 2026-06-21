@@ -1,0 +1,46 @@
+[11:21:17] INICIO DE PRUEBA: 17_CapturasConFecha
+[11:21:17] Fecha: 2026-06-21 11:21:17
+[11:21:22] Overlays con z-index alto ocultados
+[11:21:23] ESCAPE enviado para intentar cerrar overlay
+[11:21:23] Etapa 1: Pagina principal cargada
+[11:21:23] Captura guardada: 2026-06-21_11-21-23_01_Etapa_Home.png
+[11:21:23] Ruta evidencia: Evidencias_Pru/01_Etapa_Home.png
+[11:21:27] Google vignette cerrado navegando a URL limpia: https://automationexercise.com/
+[11:21:27] Etapa 2: Seccion Products cargada
+[11:21:28] Captura guardada: 2026-06-21_11-21-27_02_Etapa_Products.png
+[11:21:28] Ruta evidencia: Evidencias_Pru/02_Etapa_Products.png
+[11:21:30] Overlays con z-index alto ocultados
+[11:21:30] ESCAPE enviado para intentar cerrar overlay
+[11:21:31] Etapa 3: Detalle de producto cargado
+[11:21:31] Captura guardada: 2026-06-21_11-21-31_03_Etapa_Detalle.png
+[11:21:31] Ruta evidencia: Evidencias_Pru/03_Etapa_Detalle.png
+[11:21:36] Overlays con z-index alto ocultados
+[11:21:36] ESCAPE enviado para intentar cerrar overlay
+[11:21:37] Etapa 4: Seccion Contact Us cargada
+[11:21:37] Captura guardada: 2026-06-21_11-21-37_04_Etapa_Contacto.png
+[11:21:37] Ruta evidencia: Evidencias_Pru/04_Etapa_Contacto.png
+[11:22:23] Overlays con z-index alto ocultados
+[11:22:24] ESCAPE enviado para intentar cerrar overlay
+[11:22:24] Etapa 5: Seccion Login/Signup cargada
+[11:22:24] Captura guardada: 2026-06-21_11-22-24_05_Etapa_Login.png
+[11:22:24] Ruta evidencia: Evidencias_Pru/05_Etapa_Login.png
+[11:22:29] Overlays con z-index alto ocultados
+[11:22:29] ESCAPE enviado para intentar cerrar overlay
+[11:22:31] Captura guardada: 2026-06-21_11-22-31_06_Elemento_Logo.png
+[11:22:31] Ruta evidencia elemento 1: Evidencias_Pru/06_Elemento_Logo.png
+[11:22:34] Overlays con z-index alto ocultados
+[11:22:35] ESCAPE enviado para intentar cerrar overlay
+[11:22:37] Captura guardada: 2026-06-21_11-22-36_07_Elemento_CampoBusqueda.png
+[11:22:37] Ruta evidencia elemento 2: Evidencias_Pru/07_Elemento_CampoBusqueda.png
+[11:22:38] Captura guardada: 2026-06-21_11-22-37_08_Elemento_BotonBuscar.png
+[11:22:38] Ruta evidencia elemento 3: Evidencias_Pru/08_Elemento_BotonBuscar.png
+[11:22:43] Overlays con z-index alto ocultados
+[11:22:44] ESCAPE enviado para intentar cerrar overlay
+[11:22:44] Captura guardada: 2026-06-21_11-22-44_09_Elemento_FormularioSignup.png
+[11:22:44] Ruta evidencia elemento 4: Evidencias_Pru/09_Elemento_FormularioSignup.png
+[11:22:48] Overlays con z-index alto ocultados
+[11:22:48] ESCAPE enviado para intentar cerrar overlay
+[11:22:50] Captura guardada: 2026-06-21_11-22-50_10_Elemento_Footer.png
+[11:22:50] Ruta evidencia elemento 5: Evidencias_Pru/10_Elemento_Footer.png
+[11:22:50] Total: 10 capturas guardadas con fecha y hora
+[11:22:50] PRUEBA FINALIZADA

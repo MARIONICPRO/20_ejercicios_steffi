@@ -1,0 +1,19 @@
+[11:23:34] INICIO DE PRUEBA: 19_AlertaDemoblaze
+[11:23:34] Fecha: 2026-06-21 11:23:34
+[11:23:36] Demoblaze cargado
+[11:23:36] Captura guardada: 2026-06-21_11-23-36_01_AntesAccion.png
+[11:23:36] Producto seleccionado: Samsung galaxy s6
+[11:23:37] Captura guardada: 2026-06-21_11-23-37_02_ProductoSeleccionado.png
+[11:23:38] Boton Add to cart localizado
+[11:23:39] Captura guardada: 2026-06-21_11-23-39_03_BotonGeneraAlerta.png
+[11:23:39] Clic en Add to cart ejecutado
+[11:23:40] Captura guardada: 2026-06-21_11-23-39_04_DespuesClic.png
+[11:23:40] Texto de la alerta capturada: Product added
+[11:23:40] Error al capturar: unexpected alert open: {Alert text : Product added}
+  (Session info: chrome=149.0.7827.115): Product added
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [e910e5b39f7e9edad9d35ad4a8e287b9, screenshot {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.115, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\Users\ivanc\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60148}, goog:processID: 14872, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60148/devtoo..., se:cdpVersion: 149.0.7827.115, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e910e5b39f7e9edad9d35ad4a8e287b9

@@ -1,0 +1,17 @@
+[11:20:55] INICIO DE PRUEBA: 15_LoginCorrecto
+[11:20:55] Fecha: 2026-06-21 11:20:55
+[11:20:59] Pagina de login de OrangeHRM cargada
+[11:20:59] Captura guardada: 2026-06-21_11-20-59_01_PantallaLogin.png
+[11:21:00] Captura guardada: 2026-06-21_11-21-00_02_CampoUsuario.png
+[11:21:01] Captura guardada: 2026-06-21_11-21-01_03_CampoPassword.png
+[11:21:01] Credenciales validas ingresadas
+[11:21:01] Captura guardada: 2026-06-21_11-21-01_04_DatosIngresados.png
+[11:21:02] Captura guardada: 2026-06-21_11-21-02_05_BotonLogin.png
+[11:21:02] Clic en boton Login ejecutado
+[11:21:04] Autenticacion exitosa - Panel principal cargado
+[11:21:04] Captura guardada: 2026-06-21_11-21-04_06_PanelPrincipal.png
+[11:21:04] Titulo del dashboard: Dashboard
+[11:21:05] Captura guardada: 2026-06-21_11-21-05_07_TituloDashboard.png
+[11:21:05] Menu lateral cargado y visible
+[11:21:06] Captura guardada: 2026-06-21_11-21-06_08_MenuLateral.png
+[11:21:06] PRUEBA FINALIZADA

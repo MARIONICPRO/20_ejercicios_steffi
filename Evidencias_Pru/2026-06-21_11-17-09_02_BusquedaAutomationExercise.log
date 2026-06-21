@@ -1,0 +1,21 @@
+[11:17:09] INICIO DE PRUEBA: 02_BusquedaAutomationExercise
+[11:17:09] Fecha: 2026-06-21 11:17:09
+[11:17:15] Overlays con z-index alto ocultados
+[11:17:15] ESCAPE enviado para intentar cerrar overlay
+[11:17:16] Pagina principal de Automation Exercise cargada
+[11:17:16] Clic en Products ejecutado normalmente
+[11:17:21] Google vignette cerrado navegando a URL limpia: https://automationexercise.com/
+[11:17:22] No estamos en /products (URL actual: https://automationexercise.com/), navegando directamente
+[11:17:26] Overlays con z-index alto ocultados
+[11:17:27] ESCAPE enviado para intentar cerrar overlay
+[11:17:27] Pagina de productos cargada y confirmada por URL: https://automationexercise.com/products
+[11:17:27] Captura guardada: 2026-06-21_11-17-27_01_PaginaProductos.png
+[11:17:28] Captura guardada: 2026-06-21_11-17-28_02_CampoBusqueda.png
+[11:17:28] Texto de busqueda ingresado: Blue Top
+[11:17:30] Captura guardada: 2026-06-21_11-17-29_03_BotonBuscar.png
+[11:17:31] Clic en boton de busqueda ejecutado
+[11:17:34] Resultados encontrados: 1 producto(s)
+[11:17:34] Captura guardada: 2026-06-21_11-17-34_04_ResultadoBusqueda.png
+[11:17:34] Busqueda exitosa: se encontraron coincidencias para Blue Top
+[11:17:35] Captura guardada: 2026-06-21_11-17-35_05_ProductoEncontrado.png
+[11:17:35] PRUEBA FINALIZADA

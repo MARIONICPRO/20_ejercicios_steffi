@@ -1,0 +1,22 @@
+[11:20:16] INICIO DE PRUEBA: 12_CompraIncompleta
+[11:20:16] Fecha: 2026-06-21 11:20:16
+[11:20:18] Demoblaze cargado
+[11:20:19] Producto agregado al carrito
+[11:20:22] Captura guardada: 2026-06-21_11-20-22_01_Carrito.png
+[11:20:22] Captura guardada: 2026-06-21_11-20-22_02_ProductoEnCarrito.png
+[11:20:24] Captura guardada: 2026-06-21_11-20-23_03_BotonPlaceOrder.png
+[11:20:24] Formulario de compra abierto
+[11:20:24] Captura guardada: 2026-06-21_11-20-24_04_FormularioCompra.png
+[11:20:25] Intento de compra con campos vacios
+[11:20:26] Intento fallido - Alerta generada: Please fill out Name and Creditcard.
+[11:20:26] Error al capturar: unexpected alert open: {Alert text : Please fill out Name and Creditcard.}
+  (Session info: chrome=149.0.7827.115): Please fill out Name and Creditcard.
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [dfbebdf1f47470b5ee4d06ded9d2a32d, screenshot {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.115, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\Users\ivanc\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53364}, goog:processID: 12660, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53364/devtoo..., se:cdpVersion: 149.0.7827.115, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: dfbebdf1f47470b5ee4d06ded9d2a32d
+[11:20:26] Intento fallido - No se genero alerta
+[11:20:26] Captura guardada: 2026-06-21_11-20-26_05_FormularioVacio.png
+[11:20:26] PRUEBA FINALIZADA

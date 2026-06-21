@@ -1,0 +1,14 @@
+[11:17:50] INICIO DE PRUEBA: 04_ConsultaWikipedia
+[11:17:50] Fecha: 2026-06-21 11:17:50
+[11:17:51] Wikipedia en espanol cargada
+[11:17:51] Captura guardada: 2026-06-21_11-17-51_01_PaginaPrincipal.png
+[11:17:52] Captura guardada: 2026-06-21_11-17-52_02_BarraBusqueda.png
+[11:17:53] Palabra buscada: Selenium
+[11:17:54] Captura guardada: 2026-06-21_11-17-53_03_BotonBusqueda.png
+[11:17:54] Elemento obsoleto, reintentando...
+[11:17:55] Busqueda ejecutada con ENTER (fallo el boton)
+[11:17:55] Titulo del articulo encontrado: Selenium
+[11:17:55] URL cargada: https://es.wikipedia.org/wiki/Selenium
+[11:17:56] Captura guardada: 2026-06-21_11-17-55_04_ResultadoBusqueda.png
+[11:17:56] Captura guardada: 2026-06-21_11-17-56_05_TituloArticulo.png
+[11:17:56] PRUEBA FINALIZADA

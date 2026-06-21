@@ -1,0 +1,19 @@
+[11:19:30] INICIO DE PRUEBA: 10_RegistroUsuario
+[11:19:30] Fecha: 2026-06-21 11:19:30
+[11:19:35] Overlays con z-index alto ocultados
+[11:19:36] ESCAPE enviado para intentar cerrar overlay
+[11:19:36] Pagina principal de Automation Exercise cargada
+[11:19:37] Captura guardada: 2026-06-21_11-19-36_01_PaginaInicio.png
+[11:19:39] Formulario de registro cargado
+[11:19:39] Overlays con z-index alto ocultados
+[11:19:40] ESCAPE enviado para intentar cerrar overlay
+[11:19:40] Captura guardada: 2026-06-21_11-19-40_02_FormularioRegistro.png
+[11:19:41] Captura guardada: 2026-06-21_11-19-41_03_CampoNombre.png
+[11:19:41] Campo Nombre diligenciado: Ivan Clavijo
+[11:19:42] Captura guardada: 2026-06-21_11-19-42_04_CampoEmail.png
+[11:19:43] Campo Email diligenciado con email unico
+[11:19:44] Captura guardada: 2026-06-21_11-19-44_05_BotonSignup.png
+[11:19:44] Clic en boton Signup
+[11:19:46] Proceso de registro iniciado
+[11:19:47] Captura guardada: 2026-06-21_11-19-46_06_DatosIngresados.png
+[11:19:47] PRUEBA FINALIZADA

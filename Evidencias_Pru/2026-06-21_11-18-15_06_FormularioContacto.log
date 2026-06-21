@@ -1,0 +1,24 @@
+[11:18:15] INICIO DE PRUEBA: 06_FormularioContacto
+[11:18:15] Fecha: 2026-06-21 11:18:15
+[11:18:20] Overlays con z-index alto ocultados
+[11:18:20] ESCAPE enviado para intentar cerrar overlay
+[11:18:21] Automation Exercise cargado
+[11:18:23] Pagina Contact Us cargada
+[11:18:23] Overlays con z-index alto ocultados
+[11:18:24] ESCAPE enviado para intentar cerrar overlay
+[11:18:25] Captura guardada: 2026-06-21_11-18-24_01_PaginaContacto.png
+[11:18:25] Captura guardada: 2026-06-21_11-18-25_02_CampoNombre.png
+[11:18:26] Campo Nombre diligenciado: Ivan Clavijo
+[11:18:27] Captura guardada: 2026-06-21_11-18-26_03_CampoEmail.png
+[11:18:27] Campo Email diligenciado: ivan@nexpixel.com
+[11:18:28] Captura guardada: 2026-06-21_11-18-27_04_CampoAsunto.png
+[11:18:28] Campo Asunto diligenciado: Prueba Selenium
+[11:18:29] Captura guardada: 2026-06-21_11-18-29_05_CampoMensaje.png
+[11:18:29] Campo Mensaje diligenciado
+[11:18:29] Captura guardada: 2026-06-21_11-18-29_06_FormularioLleno.png
+[11:18:30] Captura guardada: 2026-06-21_11-18-30_07_BotonEnviar.png
+[11:18:30] Clic en boton Enviar
+[11:18:30] Alerta detectada: Press OK to proceed!
+[11:18:30] Formulario enviado correctamente
+[11:18:30] Captura guardada: 2026-06-21_11-18-30_08_MensajeFinal.png
+[11:18:30] PRUEBA FINALIZADA

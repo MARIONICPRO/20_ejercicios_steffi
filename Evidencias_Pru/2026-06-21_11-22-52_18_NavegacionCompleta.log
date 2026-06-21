@@ -1,0 +1,33 @@
+[11:22:52] INICIO DE PRUEBA: 18_NavegacionCompleta
+[11:22:52] Fecha: 2026-06-21 11:22:52
+[11:22:58] Overlays con z-index alto ocultados
+[11:22:58] ESCAPE enviado para intentar cerrar overlay
+[11:22:59] Seccion visitada: Home | URL: https://automationexercise.com/ | Hora: 11:22:59
+[11:22:59] Captura guardada: 2026-06-21_11-22-59_01_Seccion_Home.png
+[11:23:00] Captura guardada: 2026-06-21_11-23-00_02_Elemento_Home.png
+[11:23:00] Elemento principal de Home capturado
+[11:23:04] Overlays con z-index alto ocultados
+[11:23:04] ESCAPE enviado para intentar cerrar overlay
+[11:23:05] Seccion visitada: Products | URL: https://automationexercise.com/products | Hora: 11:23:05
+[11:23:05] Captura guardada: 2026-06-21_11-23-05_01_Seccion_Products.png
+[11:23:06] Captura guardada: 2026-06-21_11-23-06_02_Elemento_Products.png
+[11:23:06] Elemento principal de Products capturado
+[11:23:16] Overlays con z-index alto ocultados
+[11:23:17] ESCAPE enviado para intentar cerrar overlay
+[11:23:17] Seccion visitada: DetalleProducto | URL: https://automationexercise.com/product_details/1 | Hora: 11:23:17
+[11:23:17] Captura guardada: 2026-06-21_11-23-17_01_Seccion_DetalleProducto.png
+[11:23:18] Captura guardada: 2026-06-21_11-23-18_02_Elemento_DetalleProducto.png
+[11:23:18] Elemento principal de DetalleProducto capturado
+[11:23:23] Overlays con z-index alto ocultados
+[11:23:24] ESCAPE enviado para intentar cerrar overlay
+[11:23:24] Seccion visitada: Contacto | URL: https://automationexercise.com/contact_us | Hora: 11:23:24
+[11:23:24] Captura guardada: 2026-06-21_11-23-24_01_Seccion_Contacto.png
+[11:23:25] Captura guardada: 2026-06-21_11-23-25_02_Elemento_Contacto.png
+[11:23:25] Elemento principal de Contacto capturado
+[11:23:29] Overlays con z-index alto ocultados
+[11:23:30] ESCAPE enviado para intentar cerrar overlay
+[11:23:31] Seccion visitada: Login | URL: https://automationexercise.com/login | Hora: 11:23:31
+[11:23:31] Captura guardada: 2026-06-21_11-23-31_01_Seccion_Login.png
+[11:23:32] Captura guardada: 2026-06-21_11-23-31_02_Elemento_Login.png
+[11:23:32] Elemento principal de Login capturado
+[11:23:32] PRUEBA FINALIZADA
